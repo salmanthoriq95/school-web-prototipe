@@ -1,0 +1,25 @@
+.
+├── app
+│   └── app.vue
+├── assets
+│   └── css
+│       └── main.css
+├── layout
+│   └── deafult.vue
+├── nuxt.config.ts
+├── package.json
+├── package-lock.json
+├── pages
+│   ├── berita.vue
+│   ├── index.vue
+│   ├── kegiatan.vue
+│   ├── kontak.vue
+│   └── program.vue
+├── public
+│   ├── favicon.ico
+│   └── robots.txt
+├── README.md
+├── tree.txt
+└── tsconfig.json
+
+7 directories, 16 files
