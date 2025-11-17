@@ -10,7 +10,7 @@
             >
               S
             </div>
-            <h1 class="text-xl font-bold text-gray-800">SMK N 28</h1>
+            <h1 class="text-xl font-bold text-gray-800">SMKN 28 Jakarta</h1>
           </div>
 
           <ul class="hidden md:flex gap-6 items-center">

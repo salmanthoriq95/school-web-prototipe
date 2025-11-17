@@ -8,7 +8,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div>
             <h1 class="text-5xl font-bold mb-4">
-              Selamat Datang di SMK Negeri 28 Jakarta
+              Selamat Datang di SMK Negeri 28 Jakarta Selatan
             </h1>
             <p class="text-xl text-gray-100 mb-8">
               Pendidikan Vokasi Berkualitas untuk Masa Depan Cemerlang
@@ -32,7 +32,7 @@
             <div
               class="w-full h-80 bg-gray-300 rounded-lg flex items-center justify-center"
             >
-              <span class="text-gray-600">Foto Hero Section</span>
+              <span class="text-gray-600"><img src="https://www.smkn28jakarta.sch.id/upload/picture/63622012osis2024_2025.JPG"></span>
             </div>
           </div>
         </div>
